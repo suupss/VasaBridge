@@ -1,0 +1,11 @@
+
+# Ignore compiled files
+*.class
+*.pyc
+
+# Ignore environment files
+venv/
+db.sqlite3
+
+
+

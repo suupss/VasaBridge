@@ -1,0 +1,20 @@
+#use python 3.9
+
+tensorflow-gpu==2.10.1
+numpy<2
+
+gtts
+pydub
+
+librosa
+noisereduce
+SpeechRecognition
+fuzzywuzzy
+jiwer
+python-Levenshtein
+editdistance
+
+django
+djangorestframework
+django-cors-headers
+djoser
